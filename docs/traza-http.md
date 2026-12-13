@@ -47,7 +47,7 @@ En otra terminal, ejecuta el comando con el que se capturó el intercambio.
 `--verbose` muestra las cabeceras enviadas con `>` y las recibidas con `<`.
 
 ```bash
-curl --disable --noproxy '*' --verbose +  -H 'Accept: application/json' +  http://127.0.0.1:8081/api/info
+curl --disable --noproxy '*' --verbose -H 'Accept: application/json' http://127.0.0.1:8081/api/info
 ```
 
 En Postman, crea una petición `GET` a
