@@ -90,7 +90,27 @@ y `documentacion`.
 - Aplicar la política de IA indicada en la tarea y las normas de UD1; no usar
   IA generativa para resolver o redactar esta actividad.
 
-## Alcance del starter
+### Verificación y evidencias
+
+La comprobación final con JDK 25.0.5.0.3 y Maven 3.9.11 dio **4 pruebas
+correctas, 0 fallos y 0 errores** al ejecutar `./mvnw clean test`.
+
+Para arrancar el servidor en el mismo puerto de las capturas, ejecuta:
+
+```bash
+./mvnw spring-boot:run -Dspring-boot.run.arguments="--server.address=127.0.0.1 --server.port=8081"
+```
+
+| Evidencia | Resultado |
+|---|---|
+| [Traza HTTP e instrucciones del cliente](docs/traza-http.md) | `GET /api/info` devuelve `200` y el JSON esperado. |
+| [Ciclo TDD de `GET /api/info`](docs/tdd-api-info.md) | La prueba recibió `404` antes de implementar la ruta y pasó después del cambio. |
+| [Error controlado y medida de seguridad](docs/error-http.md) | `GET /api/no-existe` devuelve `404` en JSON y omite la traza de pila. |
+
+El [borrador del issue de entrega](docs/entrega.md) reúne los enlaces y las
+comprobaciones realizadas.
+
+## Alcance del starter original
 
 Incluye Spring Boot 4.0.5, JDK 25, Maven Wrapper, un controlador mínimo con
 HTML, JSON y `/health`, y tres pruebas verdes. No incluye la solución de
