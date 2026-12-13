@@ -10,19 +10,11 @@ entrega en ese repositorio privado, no en la plantilla pública. En GitHub, el
 equipo no debe pulsar «Use this template» para trabajar directamente sobre la
 plantilla común.
 
-## 1. Completar al crear el repositorio
-
-- **Equipo:** nombre o identificador acordado.
-- **Integrantes y usuario GitHub:** completar la tabla.
-- **Responsabilidades/slices:** identificar quién se responsabiliza de cada
-  evidencia; el trabajo puede revisarse en equipo.
+## 1. Autor y responsabilidades
 
 | Integrante | Usuario GitHub | Slice o responsabilidad |
 |---|---|---|
-| Integrante 1 | `@usuario` | HTTP / traza |
-| Integrante 2 | `@usuario` | Endpoint y prueba TDD |
-| Integrante 3 | `@usuario` | Seguridad o error controlado |
-| Integrante 4 (si procede) | `@usuario` | Integración, documentación y apoyo |
+| Dayron Torres | `@DayronTorresYegua` | Traza HTTP, endpoint y pruebas TDD, error controlado y documentación de entrega |
 
 No añadas contraseñas, tokens, cookies reales, datos personales ni rutas
 locales del equipo.
